@@ -42,7 +42,7 @@ Garnish with extra herbs or grated cheese for a rich, café-style flavor.
 ## Why This Recipe Works for Beginners
 This guide focuses on technique, not complexity. The steps are simple, and the ingredients are accessible. Once you understand the basics of preparing the white sauce, you can easily experiment with chicken, vegetables or extra seasoning to create multiple variations.
 
-For more creamy pasta ideas, you can visit[thedelicioushub](https://thedelicioushub.com/) . If you're interested in a full professional version, check out my main blog white-sauce-pasta-creamy-bechamel-pasta”, where I’ve shared advanced tips and flavor upgrades.
+For more creamy pasta ideas, you can visit [thedelicioushub](https://thedelicioushub.com/) . If you're interested in a full professional version, check out my main blog white-sauce-pasta-creamy-bechamel-pasta”, where I’ve shared advanced tips and flavor upgrades.
 
 ## Final Thoughts
 This Simple White Sauce Pasta Guide aims to help beginners achieve perfect results on their first attempt. Whether you’re cooking for yourself or your family, this creamy pasta never disappoints. Don’t forget to explore more food content on TheDeliciousHub and check the detailed pasta version on my Béchamel Pasta Blog for even richer flavors.
